@@ -221,5 +221,6 @@ __marimo__/
 # Ignore settings.txt 
 settings.txt
 
-# Do not ignore test.txt
+# Do not ignore ENV folder
+!Assignment 3/ENV/
 !Assignment 3/ENV/test.txt
