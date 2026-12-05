@@ -218,4 +218,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Ignore settings.txt 
 settings.txt
+
+# Do not ignore test.txt
+!Assignment 3/ENV/test.txt
